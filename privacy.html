@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Chính sách quyền riêng tư · Hapt</title>
-<meta name="description" content="Hapt không có máy chủ, không có tài khoản, không theo dõi. Mọi dữ liệu nằm trên iPhone của bạn.">
+<meta name="description" content="Hapt không có tài khoản, không quảng cáo, không theo dõi. Những gì bạn tạo nằm trên iPhone của bạn; Hapt chỉ gửi số liệu dùng app ẩn danh và bạn tắt được.">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -17,14 +17,15 @@
   <main>
   <article id="vi" lang="vi">
     <h1>Chính sách quyền riêng tư</h1>
-    <p class="updated">Cập nhật lần cuối: 20 tháng 11, 2026</p>
+    <p class="updated">Cập nhật lần cuối: 24 tháng 11, 2026</p>
     <p class="lead">Hapt giúp bạn khoá các app gây xao nhãng trên iPhone. Muốn mở khoá, bạn phải quét mã mở khoá đã in ra, hoặc chờ đủ giờ đã hẹn. Trang này nói rõ Hapt làm gì với dữ liệu của bạn.</p>
 
     <section class="summary" aria-labelledby="vi-tomtat">
       <h2 id="vi-tomtat">Tóm tắt</h2>
       <ul>
-        <li>Hapt không có máy chủ, không có tài khoản, không quảng cáo, không có công cụ phân tích hay theo dõi nào.</li>
-        <li>Mọi thứ bạn tạo trong Hapt chỉ nằm trên iPhone của bạn. Chúng tôi không nhận được dữ liệu nào của bạn.</li>
+        <li>Hapt không có tài khoản, không quảng cáo, không theo dõi bạn qua app hay trang web khác.</li>
+        <li>Mọi thứ bạn tạo trong Hapt (chế độ, mục tiêu, mã mở khoá, lịch sử khoá) chỉ nằm trên iPhone của bạn.</li>
+        <li>Hapt gửi số liệu dùng app ẩn danh, ví dụ đi tới màn nào hay có mua gói không, để làm app tốt hơn. Không kèm tên, email hay những gì bạn ghi. Bạn tắt được trong Cài đặt của Hapt (mục 5).</li>
         <li>Hapt không biết bạn chặn app nào hay dùng app nào bao lâu. Danh sách app do iPhone quản lý; Hapt chỉ nhận mã ẩn danh.</li>
         <li>Camera chỉ dùng để quét mã mở khoá, ngay trên máy. Hapt không chụp, không lưu và không gửi hình ảnh nào.</li>
       </ul>
@@ -61,13 +62,24 @@
 
     <h2>4. Những gì Hapt không làm</h2>
     <ul>
-      <li>Không thu thập, bán, cho thuê hay chia sẻ dữ liệu của bạn với bất kỳ ai.</li>
-      <li>Không có quảng cáo, không gắn công cụ của bên thứ ba, không phân tích hành vi, không theo dõi bạn qua các app hay trang web khác.</li>
+      <li>Không bán, cho thuê hay chia sẻ dữ liệu của bạn để quảng cáo.</li>
+      <li>Không có quảng cáo, không theo dõi bạn qua các app hay trang web khác.</li>
       <li>Không bắt tạo tài khoản, không hỏi tên, email hay số điện thoại.</li>
-      <li>Không gửi dữ liệu của bạn lên internet. Hapt chạy được cả khi không có mạng; chỉ các dịch vụ của Apple ở mục 5 mới cần mạng.</li>
+      <li>Không gửi lên internet những gì bạn tạo: chế độ, mục tiêu, câu bạn thích, mã mở khoá, app bạn chặn. Hapt chạy được cả khi không có mạng.</li>
     </ul>
 
-    <h2>5. Dịch vụ của Apple mà Hapt dùng</h2>
+    <h2>5. Số liệu ẩn danh</h2>
+    <p>Để biết phần nào của Hapt cần làm tốt hơn, Hapt gửi một ít số liệu dùng app tới PostHog, dịch vụ phân tích có máy chủ ở Mỹ.</p>
+    <ul>
+      <li><strong>Gửi gì.</strong> Mở app; đi tới màn nào của phần mở đầu; xem màn gói; mua hay khôi phục gói (loại gói, không có thông tin thanh toán); có dùng mã ưu đãi không; khoá và mở khoá (chế độ có sẵn nào, bao nhiêu phút, có mở khẩn cấp không); chuỗi ngày; dòng gốm đã mở. Kèm thông tin chung về máy: đời iPhone, bản iOS, bản Hapt, ngôn ngữ, múi giờ.</li>
+      <li><strong>Không gửi.</strong> Tên, email, Apple ID, mục tiêu, câu bạn thích, mã mở khoá, tên chế độ bạn tự đặt, app bạn chặn, vị trí.</li>
+      <li><strong>Ẩn danh.</strong> Mỗi bản cài có một mã ngẫu nhiên để nối các số liệu lại với nhau. Mã này không gắn với tên, email, Apple ID hay mã quảng cáo của bạn. Khi nhận số liệu, PostHog thấy địa chỉ IP của mạng bạn đang dùng và có thể lưu lại. Hapt đã tắt việc dùng địa chỉ IP để đoán vị trí, và không dùng nó vào việc gì khác.</li>
+      <li><strong>Câu hỏi ngắn.</strong> Thỉnh thoảng Hapt có thể hỏi một câu, ví dụ bạn biết Hapt từ đâu. Trả lời hay bỏ qua là tuỳ bạn; câu trả lời cũng được gửi ẩn danh.</li>
+      <li><strong>Tắt.</strong> Cài đặt của Hapt → Gửi số liệu ẩn danh. Tắt là ngừng gửi ngay.</li>
+    </ul>
+    <p>Số liệu này chỉ dùng để làm Hapt tốt hơn, không dùng để quảng cáo và không bán cho ai. PostHog xử lý số liệu theo <a href="https://posthog.com/privacy">chính sách quyền riêng tư của PostHog</a>.</p>
+
+    <h2>6. Dịch vụ của Apple mà Hapt dùng</h2>
     <ul>
       <li><strong>Mua gói và dùng thử.</strong> Việc trả tiền diễn ra qua App Store. Apple xử lý thanh toán; Hapt chỉ hỏi iPhone xem bạn đang có gói nào để mở tính năng tương ứng. Hapt không nhận được thông tin thanh toán, tên hay Apple ID của bạn. Bạn xem hoặc huỷ gói trong Cài đặt iPhone → tên của bạn → Đăng ký. Hết hạn gói thì vẫn mở khoá được như thường, chỉ không khoá mới được.</li>
       <li><strong>Đồng bộ iCloud, với gói trả phí.</strong> Hapt có thể đồng bộ dữ liệu của bạn, như các chế độ và thống kê, giữa các thiết bị qua iCloud của chính bạn. Dữ liệu này nằm trong tài khoản iCloud của bạn do Apple lưu giữ; chúng tôi không truy cập được. Bạn tắt đồng bộ bằng cách tắt iCloud cho Hapt trong Cài đặt iPhone.</li>
@@ -75,29 +87,29 @@
     </ul>
     <p>Dữ liệu đi qua các dịch vụ này do Apple xử lý theo <a href="https://www.apple.com/legal/privacy/">chính sách quyền riêng tư của Apple</a>.</p>
 
-    <h2>6. Giữ và xoá dữ liệu</h2>
+    <h2>7. Giữ và xoá dữ liệu</h2>
     <ul>
       <li>Dữ liệu nằm trên máy cho tới khi bạn xoá app. Xoá Hapt là xoá hết dữ liệu của Hapt trên máy, kể cả phần dùng chung với màn chặn và widget.</li>
       <li>Đang khoá thì phải mở khoá trước rồi mới xoá được app (xem mục 3).</li>
       <li>Nếu bạn dùng đồng bộ iCloud, bản sao trong iCloud không tự mất khi xoá app. Muốn xoá hẳn, hãy liên hệ chúng tôi để được hướng dẫn.</li>
     </ul>
 
-    <h2>7. Giữ an toàn</h2>
+    <h2>8. Giữ an toàn</h2>
     <ul>
       <li>Dữ liệu của Hapt được iOS bảo vệ như dữ liệu của mọi app khác trên iPhone.</li>
       <li>Ai cầm bản in hoặc ảnh mã mở khoá của bạn cũng mở được khoá trên máy bạn. Hãy cất bản in ở chỗ phù hợp và xoá ảnh mã sau khi in. Nếu lỡ để lộ mã, hãy tạo mã mới trong Cài đặt → Mã mở khoá; mã cũ sẽ hết dùng được.</li>
     </ul>
 
-    <h2>8. Trẻ em</h2>
-    <p>Hapt không thu thập dữ liệu cá nhân của bất kỳ ai, kể cả trẻ em. Hapt dùng quyền Thời gian sử dụng để bạn tự giới hạn chính mình trên máy của mình, không dùng để giám sát người khác.</p>
+    <h2>9. Trẻ em</h2>
+    <p>Hapt không thu thập dữ liệu cá nhân như tên, email hay vị trí của bất kỳ ai, kể cả trẻ em. Hapt dùng quyền Thời gian sử dụng để bạn tự giới hạn chính mình trên máy của mình, không dùng để giám sát người khác.</p>
 
-    <h2>9. Quyền của bạn</h2>
-    <p>Dữ liệu nằm trên máy bạn nên bạn toàn quyền với nó: xem và sửa ngay trong app, xoá bằng cách xoá app. Chúng tôi không giữ dữ liệu nào của bạn, nên không có gì để cung cấp, sửa hay xoá từ phía chúng tôi. Nếu có câu hỏi, cứ liên hệ.</p>
+    <h2>10. Quyền của bạn</h2>
+    <p>Dữ liệu nằm trên máy bạn nên bạn toàn quyền với nó: xem và sửa ngay trong app, xoá bằng cách xoá app. Số liệu ẩn danh ở mục 5 không gắn với bạn, nên chúng tôi không tìm được đâu là số liệu của bạn để cung cấp, sửa hay xoá; bạn tắt gửi được bất cứ lúc nào. Nếu có câu hỏi, cứ liên hệ.</p>
 
-    <h2>10. Khi chính sách thay đổi</h2>
+    <h2>11. Khi chính sách thay đổi</h2>
     <p>Khi Hapt thay đổi cách dùng dữ liệu, chúng tôi sẽ cập nhật trang này và ngày “Cập nhật lần cuối” ở trên cùng. Thay đổi quan trọng sẽ được ghi trong phần “Có gì mới” của bản cập nhật trên App Store.</p>
 
-    <h2>11. Liên hệ</h2>
+    <h2>12. Liên hệ</h2>
     <p>Câu hỏi về quyền riêng tư: <a href="mailto:bubget.app@gmail.com">bubget.app@gmail.com</a></p>
 
     <h2>Điều khoản sử dụng</h2>
@@ -106,14 +118,15 @@
 
   <article id="en" class="en" lang="en">
     <h1>Privacy Policy</h1>
-    <p class="updated">Last updated: November 20, 2026</p>
+    <p class="updated">Last updated: November 24, 2026</p>
     <p class="lead">Hapt helps you lock distracting apps on your iPhone. To unlock, you scan the unlock code you printed, or wait until the time you set has passed. This page explains what Hapt does with your data.</p>
 
     <section class="summary" aria-labelledby="en-summary">
       <h2 id="en-summary">Summary</h2>
       <ul>
-        <li>Hapt has no servers, no accounts, no ads, and no analytics or tracking tools.</li>
-        <li>Everything you create in Hapt stays on your iPhone. We never receive any of your data.</li>
+        <li>Hapt has no accounts, no ads, and does not track you across other apps or websites.</li>
+        <li>Everything you create in Hapt (modes, goal, unlock code, lock history) stays on your iPhone.</li>
+        <li>Hapt sends anonymous usage numbers, such as which screen you reached or whether you bought a plan, to improve the app. They never include your name, email, or anything you write. You can turn this off in Hapt’s Settings (section 5).</li>
         <li>Hapt does not know which apps you block or how long you use any app. Your iPhone manages the app list; Hapt only receives anonymous tokens.</li>
         <li>The camera is used only to scan your unlock code, on your device. Hapt does not take, store, or send any images.</li>
       </ul>
@@ -150,13 +163,24 @@
 
     <h2>4. What Hapt does not do</h2>
     <ul>
-      <li>It does not collect, sell, rent, or share your data with anyone.</li>
-      <li>It has no ads, no third-party tools, no behavioral analytics, and does not track you across other apps or websites.</li>
+      <li>It does not sell, rent, or share your data for advertising.</li>
+      <li>It has no ads and does not track you across other apps or websites.</li>
       <li>It does not ask you to create an account or for your name, email, or phone number.</li>
-      <li>It does not send your data over the internet. Hapt works offline; only the Apple services in section 5 need a connection.</li>
+      <li>It does not send what you create over the internet: your modes, goal, favorite quote, unlock code, or blocked apps. Hapt works offline.</li>
     </ul>
 
-    <h2>5. Apple services Hapt uses</h2>
+    <h2>5. Anonymous usage numbers</h2>
+    <p>To learn which parts of Hapt need work, Hapt sends a small amount of usage data to PostHog, an analytics service with servers in the United States.</p>
+    <ul>
+      <li><strong>What is sent.</strong> App opens; which onboarding screen you reached; viewing the plans screen; buying or restoring a plan (the plan type, no payment details); whether you used an offer code; locks and unlocks (which built-in mode, how many minutes, whether it was an emergency unlock); your streak; glazes you opened. Plus general device information: iPhone model, iOS version, Hapt version, language, and time zone.</li>
+      <li><strong>What is never sent.</strong> Your name, email, Apple ID, goal, favorite quote, unlock code, names of modes you created, the apps you block, or your location.</li>
+      <li><strong>Anonymous.</strong> Each install has a random ID that ties these numbers together. It is not linked to your name, email, Apple ID, or advertising identifier. When PostHog receives these numbers, it sees the IP address of the network you are on and may store it. Hapt has turned off using IP addresses to estimate location and does not use them for anything else.</li>
+      <li><strong>Short questions.</strong> Hapt may occasionally ask one question, such as how you heard about Hapt. Answering is optional, and answers are sent anonymously too.</li>
+      <li><strong>Turning it off.</strong> Hapt’s Settings → “Gửi số liệu ẩn danh” (Send anonymous usage data). Sending stops right away.</li>
+    </ul>
+    <p>This data is used only to improve Hapt. It is not used for advertising and is never sold. PostHog processes it under <a href="https://posthog.com/privacy">PostHog’s Privacy Policy</a>.</p>
+
+    <h2>6. Apple services Hapt uses</h2>
     <ul>
       <li><strong>Subscriptions and free trial.</strong> Payments go through the App Store. Apple processes the payment; Hapt only asks your iPhone which plan you have so it can turn on the matching features. Hapt never receives your payment details, name, or Apple ID. You can view or cancel your plan in iPhone Settings → your name → Subscriptions. If your plan expires, you can still unlock as usual; you just cannot start new locks.</li>
       <li><strong>iCloud sync, with a paid plan.</strong> Hapt can sync your data, such as modes and stats, between your devices through your own iCloud account. This data is stored in your iCloud account by Apple; we cannot access it. You can turn sync off by turning off iCloud for Hapt in iPhone Settings.</li>
@@ -164,29 +188,29 @@
     </ul>
     <p>Data handled by these services is processed by Apple under <a href="https://www.apple.com/legal/privacy/">Apple’s Privacy Policy</a>.</p>
 
-    <h2>6. Keeping and deleting data</h2>
+    <h2>7. Keeping and deleting data</h2>
     <ul>
       <li>Your data stays on your device until you delete the app. Deleting Hapt removes all of Hapt’s data from the device, including the data shared with the blocking screen and widget.</li>
       <li>While you are locked, you need to unlock first before you can delete the app (see section 3).</li>
       <li>If you use iCloud sync, the copy in iCloud is not removed when you delete the app. To remove it completely, contact us and we will guide you.</li>
     </ul>
 
-    <h2>7. Security</h2>
+    <h2>8. Security</h2>
     <ul>
       <li>Hapt’s data is protected by iOS like the data of any other app on your iPhone.</li>
       <li>Anyone holding a printout or image of your unlock code can unlock Hapt on your device. Keep the printout somewhere sensible and delete the image after printing. If your code is exposed, create a new one in Settings → Unlock Code; the old code stops working.</li>
     </ul>
 
-    <h2>8. Children</h2>
-    <p>Hapt does not collect personal data from anyone, including children. Hapt uses Screen Time so you can limit yourself on your own device, not to monitor other people.</p>
+    <h2>9. Children</h2>
+    <p>Hapt does not collect personal data such as names, emails, or locations from anyone, including children. Hapt uses Screen Time so you can limit yourself on your own device, not to monitor other people.</p>
 
-    <h2>9. Your rights</h2>
-    <p>Your data is on your device, so you are in full control: view and edit it in the app, and delete it by deleting the app. We do not hold any of your data, so there is nothing for us to provide, correct, or delete. If you have questions, please contact us.</p>
+    <h2>10. Your rights</h2>
+    <p>Your data is on your device, so you are in full control: view and edit it in the app, and delete it by deleting the app. The anonymous usage numbers in section 5 are not linked to you, so we cannot tell which ones are yours to provide, correct, or delete; you can stop sending them at any time. If you have questions, please contact us.</p>
 
-    <h2>10. Changes to this policy</h2>
+    <h2>11. Changes to this policy</h2>
     <p>If Hapt changes how it uses data, we will update this page and the “Last updated” date at the top. Important changes will also be noted in the “What’s New” section of the App Store update.</p>
 
-    <h2>11. Contact</h2>
+    <h2>12. Contact</h2>
     <p>Privacy questions: <a href="mailto:bubget.app@gmail.com">bubget.app@gmail.com</a></p>
 
     <h2>Terms of Use</h2>
