@@ -17,7 +17,7 @@
   <main>
   <article id="vi" lang="vi">
     <h1>Chính sách quyền riêng tư</h1>
-    <p class="updated">Cập nhật lần cuối: 24 tháng 11, 2026</p>
+    <p class="updated">Cập nhật lần cuối: 4 tháng 12, 2026</p>
     <p class="lead">Hapt giúp bạn khoá các app gây xao nhãng trên iPhone. Muốn mở khoá, bạn phải quét mã mở khoá đã in ra, hoặc chờ đủ giờ đã hẹn. Trang này nói rõ Hapt làm gì với dữ liệu của bạn.</p>
 
     <section class="summary" aria-labelledby="vi-tomtat">
@@ -40,10 +40,11 @@
       <table>
         <thead><tr><th scope="col">Dữ liệu</th><th scope="col">Dùng để</th></tr></thead>
         <tbody>
-          <tr><td>Các chế độ: tên, biểu tượng, cách chặn, giờ hẹn giờ, giờ báo thức và những ngày lặp lại</td><td>Khoá đúng như bạn đã đặt</td></tr>
+          <tr><td>Các chế độ: tên, biểu tượng, cách chặn, giờ hẹn giờ và giờ báo thức</td><td>Khoá đúng như bạn đã đặt</td></tr>
           <tr><td>App và nhóm app bạn chọn để chặn hoặc để mở</td><td>Chặn đúng những app đó. iPhone đưa cho Hapt dưới dạng mã ẩn danh, Hapt không đọc được tên app.</td></tr>
           <tr><td>Các lần khoá: giờ bắt đầu, giờ kết thúc, chế độ, có mở khẩn cấp hay không</td><td>Thống kê, chuỗi ngày, lời nhắc buổi tối và widget</td></tr>
           <tr><td>Mục tiêu và câu bạn thích, nếu bạn ghi</td><td>Hiện trên màn chặn và trong lời nhắc</td></tr>
+          <tr><td>Chữ ký ở màn cam kết lúc bắt đầu dùng Hapt, và ngày ký</td><td>Hiện lại khi bạn định mở khẩn cấp</td></tr>
           <tr><td>Mã mở khoá</td><td>Kiểm tra mã bạn quét có đúng là mã của bạn không</td></tr>
           <tr><td>Cài đặt: tiếng, rung, giờ nhắc</td><td>Giữ lựa chọn của bạn</td></tr>
         </tbody>
@@ -71,7 +72,7 @@
     <h2>5. Số liệu ẩn danh</h2>
     <p>Để biết phần nào của Hapt cần làm tốt hơn, Hapt gửi một ít số liệu dùng app tới PostHog, dịch vụ phân tích có máy chủ ở Mỹ.</p>
     <ul>
-      <li><strong>Gửi gì.</strong> Mở app; đi tới màn nào của phần mở đầu; xem màn gói; mua hay khôi phục gói (loại gói, không có thông tin thanh toán); có dùng mã ưu đãi không; khoá và mở khoá (chế độ có sẵn nào, bao nhiêu phút, có mở khẩn cấp không); chuỗi ngày; dòng gốm đã mở. Kèm thông tin chung về máy: đời iPhone, bản iOS, bản Hapt, ngôn ngữ, múi giờ.</li>
+      <li><strong>Gửi gì.</strong> Mở app; đi tới màn nào của phần mở đầu; xem màn gói và có bấm “Để sau” không; mua hay khôi phục gói (loại gói, không có thông tin thanh toán); có dùng mã ưu đãi không; kích hoạt mã mở khoá (không gửi mã); khoá và mở khoá (chế độ có sẵn nào, bao nhiêu phút, có mở khẩn cấp không); chuỗi ngày; dòng gốm đã mở. Kèm thông tin chung về máy: đời iPhone, bản iOS, bản Hapt, ngôn ngữ, múi giờ.</li>
       <li><strong>Không gửi.</strong> Tên, email, Apple ID, mục tiêu, câu bạn thích, mã mở khoá, tên chế độ bạn tự đặt, app bạn chặn, vị trí.</li>
       <li><strong>Ẩn danh.</strong> Mỗi bản cài có một mã ngẫu nhiên để nối các số liệu lại với nhau. Mã này không gắn với tên, email, Apple ID hay mã quảng cáo của bạn. Khi nhận số liệu, PostHog thấy địa chỉ IP của mạng bạn đang dùng và có thể lưu lại. Hapt đã tắt việc dùng địa chỉ IP để đoán vị trí, và không dùng nó vào việc gì khác.</li>
       <li><strong>Câu hỏi ngắn.</strong> Thỉnh thoảng Hapt có thể hỏi một câu, ví dụ bạn biết Hapt từ đâu. Trả lời hay bỏ qua là tuỳ bạn; câu trả lời cũng được gửi ẩn danh.</li>
@@ -82,7 +83,6 @@
     <h2>6. Dịch vụ của Apple mà Hapt dùng</h2>
     <ul>
       <li><strong>Mua gói và dùng thử.</strong> Việc trả tiền diễn ra qua App Store. Apple xử lý thanh toán; Hapt chỉ hỏi iPhone xem bạn đang có gói nào để mở tính năng tương ứng. Hapt không nhận được thông tin thanh toán, tên hay Apple ID của bạn. Bạn xem hoặc huỷ gói trong Cài đặt iPhone → tên của bạn → Đăng ký. Hết hạn gói thì vẫn mở khoá được như thường, chỉ không khoá mới được.</li>
-      <li><strong>Đồng bộ iCloud, với gói trả phí.</strong> Hapt có thể đồng bộ dữ liệu của bạn, như các chế độ và thống kê, giữa các thiết bị qua iCloud của chính bạn. Dữ liệu này nằm trong tài khoản iCloud của bạn do Apple lưu giữ; chúng tôi không truy cập được. Bạn tắt đồng bộ bằng cách tắt iCloud cho Hapt trong Cài đặt iPhone.</li>
       <li><strong>Báo cáo sự cố.</strong> Nếu bạn đã bật “Chia sẻ với nhà phát triển ứng dụng” trong Cài đặt → Quyền riêng tư &amp; Bảo mật → Phân tích &amp; Cải tiến, Apple có thể gửi cho chúng tôi báo cáo sự cố và số liệu sử dụng ẩn danh, không gắn với bạn. Bạn tắt được bất cứ lúc nào ở cùng chỗ đó.</li>
     </ul>
     <p>Dữ liệu đi qua các dịch vụ này do Apple xử lý theo <a href="https://www.apple.com/legal/privacy/">chính sách quyền riêng tư của Apple</a>.</p>
@@ -91,7 +91,6 @@
     <ul>
       <li>Dữ liệu nằm trên máy cho tới khi bạn xoá app. Xoá Hapt là xoá hết dữ liệu của Hapt trên máy, kể cả phần dùng chung với màn chặn và widget.</li>
       <li>Đang khoá thì phải mở khoá trước rồi mới xoá được app (xem mục 3).</li>
-      <li>Nếu bạn dùng đồng bộ iCloud, bản sao trong iCloud không tự mất khi xoá app. Muốn xoá hẳn, hãy liên hệ chúng tôi để được hướng dẫn.</li>
     </ul>
 
     <h2>8. Giữ an toàn</h2>
@@ -118,7 +117,7 @@
 
   <article id="en" class="en" lang="en">
     <h1>Privacy Policy</h1>
-    <p class="updated">Last updated: November 24, 2026</p>
+    <p class="updated">Last updated: December 4, 2026</p>
     <p class="lead">Hapt helps you lock distracting apps on your iPhone. To unlock, you scan the unlock code you printed, or wait until the time you set has passed. This page explains what Hapt does with your data.</p>
 
     <section class="summary" aria-labelledby="en-summary">
@@ -141,10 +140,11 @@
       <table>
         <thead><tr><th scope="col">Data</th><th scope="col">Used to</th></tr></thead>
         <tbody>
-          <tr><td>Modes: name, icon, blocking style, timer length, alarm time and repeat days</td><td>Lock exactly the way you set it up</td></tr>
+          <tr><td>Modes: name, icon, blocking style, timer length, and alarm time</td><td>Lock exactly the way you set it up</td></tr>
           <tr><td>Apps and app categories you choose to block or allow</td><td>Block those apps. Your iPhone gives them to Hapt as anonymous tokens; Hapt cannot read the app names.</td></tr>
           <tr><td>Lock sessions: start time, end time, mode, and whether you used an emergency unlock</td><td>Stats, streaks, evening reminders, and the widget</td></tr>
           <tr><td>Your goal and favorite quote, if you add them</td><td>Show on the blocking screen and in reminders</td></tr>
+          <tr><td>The signature you draw on the commitment screen when you start using Hapt, and its date</td><td>Show it again when you are about to use an emergency unlock</td></tr>
           <tr><td>Your unlock code</td><td>Check that the code you scan is yours</td></tr>
           <tr><td>Settings: sound, haptics, reminder time</td><td>Remember your choices</td></tr>
         </tbody>
@@ -172,7 +172,7 @@
     <h2>5. Anonymous usage numbers</h2>
     <p>To learn which parts of Hapt need work, Hapt sends a small amount of usage data to PostHog, an analytics service with servers in the United States.</p>
     <ul>
-      <li><strong>What is sent.</strong> App opens; which onboarding screen you reached; viewing the plans screen; buying or restoring a plan (the plan type, no payment details); whether you used an offer code; locks and unlocks (which built-in mode, how many minutes, whether it was an emergency unlock); your streak; glazes you opened. Plus general device information: iPhone model, iOS version, Hapt version, language, and time zone.</li>
+      <li><strong>What is sent.</strong> App opens; which onboarding screen you reached; viewing the plans screen and whether you tapped “Để sau” (Later); buying or restoring a plan (the plan type, no payment details); whether you used an offer code; activating your unlock code (the code itself is never sent); locks and unlocks (which built-in mode, how many minutes, whether it was an emergency unlock); your streak; glazes you opened. Plus general device information: iPhone model, iOS version, Hapt version, language, and time zone.</li>
       <li><strong>What is never sent.</strong> Your name, email, Apple ID, goal, favorite quote, unlock code, names of modes you created, the apps you block, or your location.</li>
       <li><strong>Anonymous.</strong> Each install has a random ID that ties these numbers together. It is not linked to your name, email, Apple ID, or advertising identifier. When PostHog receives these numbers, it sees the IP address of the network you are on and may store it. Hapt has turned off using IP addresses to estimate location and does not use them for anything else.</li>
       <li><strong>Short questions.</strong> Hapt may occasionally ask one question, such as how you heard about Hapt. Answering is optional, and answers are sent anonymously too.</li>
@@ -183,7 +183,6 @@
     <h2>6. Apple services Hapt uses</h2>
     <ul>
       <li><strong>Subscriptions and free trial.</strong> Payments go through the App Store. Apple processes the payment; Hapt only asks your iPhone which plan you have so it can turn on the matching features. Hapt never receives your payment details, name, or Apple ID. You can view or cancel your plan in iPhone Settings → your name → Subscriptions. If your plan expires, you can still unlock as usual; you just cannot start new locks.</li>
-      <li><strong>iCloud sync, with a paid plan.</strong> Hapt can sync your data, such as modes and stats, between your devices through your own iCloud account. This data is stored in your iCloud account by Apple; we cannot access it. You can turn sync off by turning off iCloud for Hapt in iPhone Settings.</li>
       <li><strong>Crash reports.</strong> If you turned on “Share With App Developers” in Settings → Privacy &amp; Security → Analytics &amp; Improvements, Apple may send us crash reports and anonymous usage numbers that are not linked to you. You can turn this off at any time in the same place.</li>
     </ul>
     <p>Data handled by these services is processed by Apple under <a href="https://www.apple.com/legal/privacy/">Apple’s Privacy Policy</a>.</p>
@@ -192,7 +191,6 @@
     <ul>
       <li>Your data stays on your device until you delete the app. Deleting Hapt removes all of Hapt’s data from the device, including the data shared with the blocking screen and widget.</li>
       <li>While you are locked, you need to unlock first before you can delete the app (see section 3).</li>
-      <li>If you use iCloud sync, the copy in iCloud is not removed when you delete the app. To remove it completely, contact us and we will guide you.</li>
     </ul>
 
     <h2>8. Security</h2>
